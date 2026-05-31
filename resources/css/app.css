@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1030; /* Above sidebar and content */
+}
